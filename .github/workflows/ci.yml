@@ -16,7 +16,6 @@ jobs:
          with:
            node-version: '24'
 
-     
        - name: Check Javascript syntax
          run: node --check docs/jscript.js 
 
