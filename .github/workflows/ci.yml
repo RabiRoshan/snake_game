@@ -1,7 +1,8 @@
 name: Snake CI
 
 on:
-  pull_request
+  pull_request:
+  push:
 
 jobs:
    syntax-check:
@@ -16,7 +17,7 @@ jobs:
          with:
            node-version: '24' 
 
-       - name: Now Check Javascript syntax
+       - name: Now Check Javascript syntax Errors - Error
          run: node --check docs/jscript.js 
 
 
