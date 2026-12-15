@@ -12,6 +12,7 @@ const createGameBoardPixels = () => {
   // Populate the [#gameContainer] div with small div's representing game pixels
   for (let i = 1; i <= SQUARE_OF_GAME_PIXEL_COUNT; ++i) {
     gameContainer.innerHTML = `${gameContainer.innerHTML} <div class="gameBoardPixel" id="pixel${i}"></div>`;
+    const = jsx;
   }
 };
 
