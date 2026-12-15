@@ -11,13 +11,13 @@ jobs:
        - name: Get repo code
          uses: actions/checkout@v4
 
-     steps:
+     
        - name: Set up Node.js
          uses: actions/setup-node@v4
          with:
            node-version: '24'
 
-     steps:
+     
        - name: Check Javascript syntax
          run: node --check docs/jscript.js 
 
