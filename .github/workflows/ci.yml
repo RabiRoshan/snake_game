@@ -11,7 +11,7 @@ jobs:
 
      steps: 
        - name: Get repo code
-         uses: actions/checkout@v4
+         uses: actions/checkout@v43
 
        - name: Set up Node.js
          uses: actions/setup-node@v4
