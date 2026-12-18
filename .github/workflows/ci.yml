@@ -1,0 +1,25 @@
+name: Snake CI
+
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+
+jobs:
+   syntax-check:
+     runs-on: ubuntu-latest
+
+     steps: 
+       - name: Get repo code
+         uses: actions/checkout@v4
+
+       - name: Set up Node.js
+         uses: actions/setup-node@v4
+         with:
+           node-version: '24'
+       - name: Now Check Javascript syntax Errors - Errors
+         run: node --check docs/jscript.js 
+
+
+
+
